@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "characters": [
+    {
+      "id": "grok",
+      "pack": "characters/grok/pack.json"
+    }
+  ]
+}
